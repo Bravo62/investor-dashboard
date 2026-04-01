@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Investor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Modern Investor Dashboard</h1>
+            <p>Smarter insights beyond the ticker price.</p>
+            <div class="search-bar">
+                <input type="text" id="stockTicker" placeholder="Enter Ticker (e.g., AAPL)">
+                <button id="searchBtn">Analyze</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="card" id="hype-section">
+                <h2>Hype vs. Reality Tracker</h2>
+                <div class="chart-container">
+                    <canvas id="hypeChart"></canvas>
+                </div>
+            </section>
+
+            <section class="card" id="esg-section">
+                <h2>Ethical Scorecard (ESG)</h2>
+                <div class="chart-container">
+                    <canvas id="esgChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
